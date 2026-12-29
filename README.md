@@ -2,7 +2,7 @@
 
 🎓 **Computer Science Master’s Student @ UniUN**  
 💻 Mostly focused on **C** and **C#**, while also exploring and building with **Rust, C++, Java, and Python**.  
-🚀 Always curious to discover new technologies, understand how things work under the hood, and write clean, efficient code.
+🚀 Always curious to discover new technologies, **understand how things work under the hood**, and write clean, efficient code.
 
 ---
 
