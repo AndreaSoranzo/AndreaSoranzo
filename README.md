@@ -1,24 +1,38 @@
-# "HELLO WORLD!", I'M ANDREA
+# Hello World, I'm Soranzo Andrea👋
 
-I'm a student constantly learing new things.
-**Always trying to improve 💪**
-<div align="center">
+🎓 **Computer Science Master’s Student @ UniUN**  
+💻 Mostly focused on **C** and **C#**, while also exploring and building with **Rust, C++, Java, and Python**.  
+🚀 Always curious to discover new technologies, understand how things work under the hood, and write clean, efficient code.
 
-## 🖥️ OS
-![](https://img.shields.io/badge/-Windows-0078D6?logo=Windows&logoColor=white&style=flat&logoWidth=20)
-  
-## 📙 Languages
-![](https://img.shields.io/badge/-CSharp-239120?logo=CSharp&logoColor=white&style=flat&logoWidth=20)
-![](https://img.shields.io/badge/-Java-007396?logo=Java&logoColor=white&style=flat&logoWidth=20)
-![](https://img.shields.io/badge/-Dart-0175C2?logo=Dart&logoColor=white&style=flat&logoWidth=20)
-![](https://img.shields.io/badge/-HTML5-E34F26?logo=HTML5&logoColor=white&style=flat&logoWidth=20)
-![](https://img.shields.io/badge/-CSS3-1572B6?logo=CSS3&logoColor=white&style=flat&logoWidth=20)
-  
-## 🔧 Frameworks
-![](https://img.shields.io/badge/-Flutter-02569B?logo=Flutter&logoColor=white&style=flat&logoWidth=20)
-![](https://img.shields.io/badge/-Bootstrap-7952B3?logo=Bootstrap&logoColor=white&style=flat&logoWidth=20)
-  
-## 📄 Others
-![](https://img.shields.io/badge/-Unity-FFFFFF?logo=Unity&logoColor=black&style=flat&logoWidth=20)
-![](https://img.shields.io/badge/-Blender-F5792A?logo=Blender&logoColor=white&style=flat&logoWidth=20)
+---
 
+### 🛠️ Tech Stack
+
+**Main Focus**  
+![Main Languages](https://skillicons.dev/icons?i=c,cs)
+
+**Also working with & exploring**  
+![Other Languages](https://skillicons.dev/icons?i=cpp,java,python,rust,git,linux)
+
+---
+
+### 📊 GitHub Stats
+
+<p align="left">
+  <img height="170em" src="https://github-stats-extended.vercel.app/api?username=AndreaSoranzo&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"/>
+  <img height="170em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AndreaSoranzo&layout=compact&langs_count=6&theme=tokyonight&hide_border=true"/>
+</p>
+
+---
+
+### 🔭 What I'm up to
+- 📚 Deepening my knowledge of **C** and embedded systems
+- 🧩 Building academic and personal projects in variour languages
+- 🎯 Open to **internships, junior roles**, and interesting collaborations
+
+---
+
+### 📫 Connect with me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:soranzoandrea.mj@gmail.com)
